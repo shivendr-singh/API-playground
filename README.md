@@ -44,15 +44,7 @@ npm run build
 
 ## GitHub demo
 
-The repository includes `.github/workflows/deploy.yml` for GitHub Pages deployment.
-
-To enable the demo:
-
-1. Push the repo to GitHub.
-2. In repository settings, enable GitHub Pages with GitHub Actions as the source.
-3. Push to `main` to trigger the deploy workflow.
-
-The workflow builds with a repo-relative base href so the demo can be hosted at `https://<your-user>.github.io/<repo-name>/`.
+Try it: [API Playground](https://shivendr-singh.github.io/API-playground/)
 
 Suggested GitHub presentation notes are in `docs/github-launch.md`.
 
