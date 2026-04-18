@@ -1,0 +1,63 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#F6EFE5"/>
+  <rect width="1600" height="900" fill="url(#paint0_radial_12_2)" fill-opacity="0.7"/>
+  <rect x="56" y="58" width="1488" height="784" rx="36" fill="#FFF8EE" fill-opacity="0.78" stroke="#B79372" stroke-opacity="0.18"/>
+  <text x="96" y="128" fill="#A9431E" font-family="Segoe UI, sans-serif" font-size="20" letter-spacing="6">FAST. MINIMAL. DEV-FRIENDLY.</text>
+  <text x="96" y="208" fill="#20160D" font-family="Segoe UI, sans-serif" font-size="78" font-weight="700">API Playground</text>
+  <text x="98" y="258" fill="#72614E" font-family="Segoe UI, sans-serif" font-size="26">A lightweight API playground with shareable requests, local history, and cURL import.</text>
+  <rect x="96" y="312" width="320" height="462" rx="28" fill="#FFF9F2" stroke="#B79372" stroke-opacity="0.18"/>
+  <text x="126" y="360" fill="#A9431E" font-family="Segoe UI, sans-serif" font-size="18" letter-spacing="4">HISTORY</text>
+  <text x="126" y="402" fill="#20160D" font-family="Segoe UI, sans-serif" font-size="34" font-weight="700">Useful requests stay nearby</text>
+  <rect x="126" y="448" width="260" height="102" rx="22" fill="#FFFFFF" stroke="#D7BCA4"/>
+  <rect x="146" y="468" width="62" height="28" rx="14" fill="#F6D7C4"/>
+  <text x="160" y="488" fill="#A9431E" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">GET</text>
+  <text x="146" y="520" fill="#20160D" font-family="Consolas, monospace" font-size="16">jsonplaceholder.typicode.com/posts/1</text>
+  <text x="146" y="540" fill="#72614E" font-family="Segoe UI, sans-serif" font-size="14">Apr 18, 5:37 PM</text>
+  <rect x="126" y="572" width="260" height="102" rx="22" fill="#FFFFFF" stroke="#D7BCA4"/>
+  <rect x="146" y="592" width="68" height="28" rx="14" fill="#F6D7C4"/>
+  <text x="158" y="612" fill="#A9431E" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700">POST</text>
+  <text x="146" y="644" fill="#20160D" font-family="Consolas, monospace" font-size="16">dummyjson.com/products/add</text>
+  <text x="146" y="664" fill="#72614E" font-family="Segoe UI, sans-serif" font-size="14">Apr 18, 5:39 PM</text>
+  <rect x="448" y="312" width="628" height="462" rx="28" fill="#FFF9F2" stroke="#B79372" stroke-opacity="0.18"/>
+  <text x="480" y="360" fill="#A9431E" font-family="Segoe UI, sans-serif" font-size="18" letter-spacing="4">REQUEST BUILDER</text>
+  <text x="480" y="402" fill="#20160D" font-family="Segoe UI, sans-serif" font-size="34" font-weight="700">Send in two clicks</text>
+  <rect x="480" y="438" width="564" height="64" rx="24" fill="#FFFFFF" stroke="#D7BCA4"/>
+  <rect x="498" y="450" width="100" height="40" rx="18" fill="#F1E1D0"/>
+  <text x="530" y="476" fill="#20160D" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">POST</text>
+  <text x="624" y="478" fill="#72614E" font-family="Consolas, monospace" font-size="19">{{baseUrl}}/posts</text>
+  <rect x="480" y="528" width="270" height="96" rx="22" fill="#FAF1E4" stroke="#D7BCA4"/>
+  <text x="504" y="562" fill="#20160D" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">Headers</text>
+  <text x="504" y="594" fill="#72614E" font-family="Consolas, monospace" font-size="16">Content-Type: application/json</text>
+  <rect x="774" y="528" width="270" height="96" rx="22" fill="#FAF1E4" stroke="#D7BCA4"/>
+  <text x="798" y="562" fill="#20160D" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">Environment</text>
+  <text x="798" y="594" fill="#72614E" font-family="Consolas, monospace" font-size="16">baseUrl = https://dummyjson.com</text>
+  <rect x="480" y="648" width="564" height="94" rx="22" fill="#FAF1E4" stroke="#D7BCA4"/>
+  <text x="504" y="682" fill="#20160D" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">JSON body</text>
+  <text x="504" y="714" fill="#72614E" font-family="Consolas, monospace" font-size="16">{ "title": "Ship a fast API client" }</text>
+  <rect x="1098" y="312" width="356" height="462" rx="28" fill="#22170D" stroke="#4C3727" stroke-opacity="0.45"/>
+  <text x="1128" y="360" fill="#F6DED1" font-family="Segoe UI, sans-serif" font-size="18" letter-spacing="4">RESPONSE VIEWER</text>
+  <text x="1128" y="402" fill="white" font-family="Segoe UI, sans-serif" font-size="34" font-weight="700">Readable on first glance</text>
+  <rect x="1128" y="438" width="136" height="80" rx="20" fill="#2D2116"/>
+  <text x="1150" y="470" fill="#BDA491" font-family="Segoe UI, sans-serif" font-size="14">Status</text>
+  <text x="1150" y="500" fill="white" font-family="Segoe UI, sans-serif" font-size="24" font-weight="700">201 Created</text>
+  <rect x="1280" y="438" width="136" height="80" rx="20" fill="#2D2116"/>
+  <text x="1302" y="470" fill="#BDA491" font-family="Segoe UI, sans-serif" font-size="14">Time</text>
+  <text x="1302" y="500" fill="white" font-family="Segoe UI, sans-serif" font-size="24" font-weight="700">182 ms</text>
+  <rect x="1128" y="542" width="288" height="186" rx="22" fill="#15100B" stroke="#4C3727"/>
+  <text x="1150" y="582" fill="#F6DED1" font-family="Consolas, monospace" font-size="17">{</text>
+  <text x="1176" y="614" fill="#E6B08F" font-family="Consolas, monospace" font-size="17">"id"</text>
+  <text x="1226" y="614" fill="#F6DED1" font-family="Consolas, monospace" font-size="17">: 101,</text>
+  <text x="1176" y="646" fill="#E6B08F" font-family="Consolas, monospace" font-size="17">"title"</text>
+  <text x="1242" y="646" fill="#F6DED1" font-family="Consolas, monospace" font-size="17">: "Ship a fast API client"</text>
+  <text x="1150" y="678" fill="#F6DED1" font-family="Consolas, monospace" font-size="17">}</text>
+  <rect x="1214" y="100" width="230" height="116" rx="24" fill="#FFF7F0" stroke="#D7BCA4"/>
+  <text x="1240" y="138" fill="#A9431E" font-family="Segoe UI, sans-serif" font-size="16" letter-spacing="3">PORTFOLIO ANGLE</text>
+  <text x="1240" y="172" fill="#20160D" font-family="Segoe UI, sans-serif" font-size="24" font-weight="700">Angular + RxJS</text>
+  <text x="1240" y="202" fill="#72614E" font-family="Segoe UI, sans-serif" font-size="17">One screen, no clutter, shareable requests.</text>
+  <defs>
+    <radialGradient id="paint0_radial_12_2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(190 68) rotate(30.4238) scale(644.616 501.302)">
+      <stop stop-color="#FFD2A8"/>
+      <stop offset="1" stop-color="#FFD2A8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
