@@ -1,0 +1,23 @@
+<aside class="history">
+  <div class="history-header">
+    <div>
+      <p class="eyebrow">History</p>
+      <h2>Useful requests stay nearby</h2>
+    </div>
+    <span>{{ history.length }} saved</span>
+  </div>
+
+  @if (history.length) {
+    <div class="history-list">
+      @for (item of history; track item.id) {
+        <button class="history-item" type="button" (click)="choose(item)">
+          <span class="method">{{ item.request.method }}</span>
+          <strong>{{ item.resolvedUrl }}</strong>
+          <small>{{ item.timestamp | date: 'MMM d, h:mm a' }}</small>
+        </button>
+      }
+    </div>
+  } @else {
+    <p class="empty-copy">Requests you send are stored in local history so you can reload them fast.</p>
+  }
+</aside>
