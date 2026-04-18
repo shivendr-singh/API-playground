@@ -1,0 +1,41 @@
+<section class="panel response-panel">
+  <div class="panel-header">
+    <div>
+      <p class="eyebrow">Response Viewer</p>
+      <h2>Readable on first glance</h2>
+    </div>
+
+    <div class="toggle-group">
+      <button type="button" [class.active]="mode === 'pretty'" (click)="setMode('pretty')">Pretty</button>
+      <button type="button" [class.active]="mode === 'raw'" (click)="setMode('raw')">Raw</button>
+    </div>
+  </div>
+
+  @if (response) {
+    <div class="summary">
+      <div>
+        <span>Status</span>
+        <strong>{{ response.status ?? 'ERR' }} {{ response.statusText }}</strong>
+      </div>
+      <div>
+        <span>Time</span>
+        <strong>{{ response.time }} ms</strong>
+      </div>
+      <div class="full-width">
+        <span>Resolved URL</span>
+        <strong>{{ response.resolvedUrl }}</strong>
+      </div>
+    </div>
+
+    @if (response.error) {
+      <p class="error-note">{{ response.error }}</p>
+    }
+
+    <pre>{{ mode === 'pretty' ? response.prettyBody : response.rawBody }}</pre>
+  } @else {
+    <div class="empty-state">
+      <p>Send a request to inspect status, timing, and the parsed response payload.</p>
+      <p>The viewer keeps both raw output and a prettified JSON mode for quick debugging.</p>
+    </div>
+  }
+</section>
