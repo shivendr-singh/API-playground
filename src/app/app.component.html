@@ -1,0 +1,49 @@
+<div class="shell">
+  <header class="topbar">
+    <div class="brand-block">
+      <p class="eyebrow">Fast. Minimal. Dev-friendly.</p>
+      <h1>API Playground</h1>
+      <p class="lede">
+        Paste a URL, send the request, and keep the useful context nearby. History, cURL import, environments, and
+        share links all stay visible without turning the screen into a maze.
+      </p>
+    </div>
+
+    <div class="status-strip">
+      <div class="status-card">
+        <span>Stack</span>
+        <strong>Angular + RxJS</strong>
+      </div>
+      <div class="status-card">
+        <span>Workflow</span>
+        <strong>One-screen request lab</strong>
+      </div>
+      <div class="status-card">
+        <span>Focus</span>
+        <strong>Shareable, local-first debugging</strong>
+      </div>
+    </div>
+  </header>
+
+  <section class="workspace">
+    <app-request-panel
+      [request]="request"
+      [environments]="environments"
+      [activeEnvironmentId]="activeEnvironmentId"
+      [bodyError]="bodyError"
+      [notice]="panelNotice"
+      [noticeTone]="panelNoticeTone"
+      [isSending]="isSending"
+      (requestChange)="onRequestChange($event)"
+      (activeEnvironmentChange)="onActiveEnvironmentChange($event)"
+      (environmentChange)="onEnvironmentChange($event)"
+      (sendRequest)="onSendRequest()"
+      (importCurl)="onImportCurl($event)"
+      (shareRequest)="onShareRequest()"
+    ></app-request-panel>
+
+    <app-response-panel [response]="response"></app-response-panel>
+
+    <app-history-sidebar [history]="history" (selectHistory)="onSelectHistory($event)"></app-history-sidebar>
+  </section>
+</div>

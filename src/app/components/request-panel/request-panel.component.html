@@ -1,0 +1,159 @@
+<section class="panel request-panel" (keydown.control.enter)="submitRequest()" (keydown.meta.enter)="submitRequest()">
+  <div class="panel-header">
+    <div>
+      <p class="eyebrow">Request Builder</p>
+      <h2>Send in two clicks</h2>
+    </div>
+
+    <div class="toolbar">
+      <button class="ghost" type="button" (click)="toggleCurlImport()">
+        {{ showCurlImport ? 'Close cURL' : 'Import cURL' }}
+      </button>
+      <button class="ghost" type="button" (click)="shareCurrentRequest()">Share link</button>
+      <button class="ghost" type="button" (click)="formatBody()">Format JSON</button>
+      <button class="send" type="button" (click)="submitRequest()" [disabled]="isSending">
+        {{ isSending ? 'Sending...' : 'Send request' }}
+      </button>
+    </div>
+  </div>
+
+  <label class="request-bar">
+    <select [ngModel]="request.method" (ngModelChange)="updateMethod($event)">
+      <option value="GET">GET</option>
+      <option value="POST">POST</option>
+      <option value="PUT">PUT</option>
+      <option value="DELETE">DELETE</option>
+    </select>
+
+    <input
+      type="text"
+      [ngModel]="request.url"
+      (ngModelChange)="updateUrl($event)"
+      placeholder="https://api.example.com/users"
+      aria-label="Request URL"
+    >
+  </label>
+
+  <p class="helper">Use `Ctrl+Enter` or `Cmd+Enter` to send the current request.</p>
+
+  @if (notice) {
+    <div class="notice" [class.error]="noticeTone === 'error'">
+      {{ notice }}
+    </div>
+  }
+
+  @if (showCurlImport) {
+    <section class="curl-import">
+      <div class="section-title">
+        <h3>Paste cURL</h3>
+        <span>Import a quick command into the form</span>
+      </div>
+
+      <textarea
+        [(ngModel)]="curlInput"
+        rows="4"
+        placeholder='curl -X POST https://api.example.com -H "Authorization: token" -d "{\"name\":\"Ada\"}"'
+      ></textarea>
+
+      <button class="ghost" type="button" (click)="applyCurlImport()">Apply import</button>
+    </section>
+  }
+
+  <div class="section-grid">
+    <section class="card">
+      <div class="section-title">
+        <h3>Headers</h3>
+        <span>Toggle or remove any header before sending</span>
+      </div>
+
+      <div class="stack">
+        @for (header of request.headers; track $index) {
+          <div class="row">
+            <input
+              type="checkbox"
+              [ngModel]="header.enabled"
+              (ngModelChange)="updateHeader($index, 'enabled', $event)"
+              aria-label="Toggle header"
+            >
+            <input
+              type="text"
+              [ngModel]="header.key"
+              (ngModelChange)="updateHeader($index, 'key', $event)"
+              placeholder="Header key"
+            >
+            <input
+              type="text"
+              [ngModel]="header.value"
+              (ngModelChange)="updateHeader($index, 'value', $event)"
+              placeholder="Header value"
+            >
+            <button class="icon-button" type="button" (click)="removeHeader($index)">Remove</button>
+          </div>
+        }
+      </div>
+
+      <button class="ghost" type="button" (click)="addHeader()">Add header</button>
+    </section>
+
+    <section class="card">
+      <div class="section-title">
+        <h3>Environment</h3>
+        <span>Variables interpolate in the URL, headers, and body</span>
+      </div>
+
+      <label class="environment-select">
+        <span>Active preset</span>
+        <select [ngModel]="activeEnvironmentId" (ngModelChange)="updateActiveEnvironment($event)">
+          @for (environment of environments; track environment.id) {
+            <option [value]="environment.id">{{ environment.label }}</option>
+          }
+        </select>
+      </label>
+
+      @if (activeEnvironment; as environment) {
+        <div class="stack">
+          @for (variable of environment.variables; track $index) {
+            <div class="row">
+              <input
+                type="text"
+                [ngModel]="variable.key"
+                (ngModelChange)="updateEnvironmentVariable($index, 'key', $event)"
+                placeholder="Variable name"
+              >
+              <input
+                type="text"
+                [ngModel]="variable.value"
+                (ngModelChange)="updateEnvironmentVariable($index, 'value', $event)"
+                placeholder="Variable value"
+              >
+              <button class="icon-button" type="button" (click)="removeEnvironmentVariable($index)">Remove</button>
+            </div>
+          }
+        </div>
+      }
+
+      <button class="ghost" type="button" (click)="addEnvironmentVariable()">Add variable</button>
+    </section>
+  </div>
+
+  <section class="body-card">
+    <div class="section-title">
+      <h3>JSON body</h3>
+      <span>Keep it simple, validated, and easy to format</span>
+    </div>
+
+    <textarea
+      class="body-input"
+      [ngModel]="request.body"
+      (ngModelChange)="updateBody($event)"
+      rows="8"
+      placeholder='{"name": "Ada"}'
+    ></textarea>
+
+    @if (bodyError) {
+      <p class="error-text">{{ bodyError }}</p>
+    } @else {
+      <p class="helper">Empty bodies are allowed. JSON bodies are prettified before you send them.</p>
+    }
+  </section>
+</section>
